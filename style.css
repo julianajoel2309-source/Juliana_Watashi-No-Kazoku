@@ -339,6 +339,7 @@ summary:hover {
     height: 80px;
     background: #72502f;
     margin: auto;
+    flex-grow: 1;
 }
 .garis-hubung-orang-tua {
     width: 325px;
